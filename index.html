@@ -3,99 +3,83 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>PowerlynQ Line-Card Analyzer</title>
-  <meta name="description" content="A personal, non-commercial research prototype that scores whether published manufacturers’ representative line cards look complementary. Free. No accounts. Not a consultancy." />
+  <title>Powerlynq LLC · North Bend, WA</title>
+  <meta name="description" content="Powerlynq LLC is a North Bend, Washington company focused on technical sales and manufacturer representation." />
+  <meta name="author" content="Powerlynq LLC" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://powerlynq.com/" />
-  <meta property="og:title" content="PowerlynQ Line-Card Analyzer" />
-  <meta property="og:description" content="A personal research prototype for scoring whether published lines look complementary. Not a firm. Not for sale." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Powerlynq LLC · North Bend, WA" />
+  <meta property="og:description" content="Technical sales and manufacturer representation. North Bend, Washington." />
   <meta property="og:url" content="https://powerlynq.com/" />
+  <meta property="og:site_name" content="Powerlynq LLC" />
   <meta property="og:image" content="https://powerlynq.com/logos/powerlynq-icon-800-dark.png" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <script src="analytics-config.js"></script>
-  <script src="analytics.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/analytics-config.js"></script>
+  <script src="/analytics.js"></script>
+  <style>
+    /* Minimal homepage layout. Uses the styles.css base tokens; styles.css itself is unchanged. */
+    body.home-minimal { min-height: 100vh; display: flex; flex-direction: column; }
+    .home-minimal .site-header { height: auto; }
+    .home-minimal .header-inner { height: auto; padding: 1.25rem 0; }
+    .home-minimal main { flex: 1; display: flex; }
+    .home-minimal .hero { flex: 1; display: flex; align-items: center; padding: clamp(3.5rem, 10vw, 7rem) 0; }
+    .home-minimal .hero h1 { margin-bottom: 0.9rem; }
+    .home-minimal .home-place { color: var(--slate-600); font-size: 1.05rem; margin-top: 1.25rem; }
+    .home-minimal .site-footer { padding: 1.75rem 0; }
+    .home-minimal .site-footer p { font-size: 0.9rem; color: var(--slate-400); }
+    .home-minimal .site-footer a { color: var(--slate-300); text-decoration: underline; text-underline-offset: 3px; }
+    .home-minimal .site-footer a:hover { color: var(--cyan-400); }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Powerlynq LLC",
+    "url": "https://powerlynq.com",
+    "logo": "https://powerlynq.com/logos/powerlynq-icon.svg",
+    "description": "Technical sales and manufacturer representation.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "North Bend",
+      "addressRegion": "WA",
+      "addressCountry": "US"
+    }
+  }
+  </script>
 </head>
-<body>
+<body class="home-minimal">
   <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="logo" href="#top" aria-label="PowerlynQ home">
-        <img class="logo-lockup" src="logos/powerlynq-lockup-light.svg" alt="PowerlynQ" width="1100" height="360" />
+      <a class="logo" href="/" aria-label="Powerlynq LLC home">
+        <img class="logo-lockup" src="/logos/powerlynq-lockup-light.svg" alt="PowerlynQ" width="1100" height="360" />
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href="/analyzer/">Analyzer</a>
-        <a href="line-card-index.html">Public index</a>
-        <a href="method.html">Method</a>
-        <a href="disclaimer.html">Disclaimer</a>
-      </nav>
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
     </div>
-    <nav class="mobile-nav" id="mobile-nav" hidden>
-      <a href="/analyzer/">Analyzer</a>
-      <a href="line-card-index.html">Public index</a>
-      <a href="method.html">Method</a>
-      <a href="disclaimer.html">Disclaimer</a>
-    </nav>
   </header>
 
   <main id="main">
     <section class="hero">
       <div class="hero-grid" aria-hidden="true"></div>
-      <div class="container hero-inner hero-wide">
-        <p class="eyebrow">Personal research prototype · not a company</p>
-        <h1>PowerlynQ Line-Card Analyzer</h1>
-        <p class="lead"><strong>A personal research prototype for scoring whether published lines look complementary.</strong></p>
-        <p class="lead">
-          This site is a non-commercial experiment. It scores published manufacturers’ representative line cards
-          and a candidate principal against simple fit factors: overlapping calls, technical match, conflict risk,
-          and card load.
-        </p>
-        <p class="lead">
-          It does not recommend that you add or drop a line. It does not review contracts. It is not legal,
-          compensation, or exclusivity advice. It is a first-pass screen of public information so you can see the method.
-        </p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="/analyzer/">Run the analyzer</a>
-          <a class="btn btn-ghost" href="line-card-index.html">View the public index</a>
-          <a class="btn btn-ghost" href="method.html">How scoring works</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Two tools</p>
-          <h2>Free. No accounts. No fees.</h2>
-        </div>
-        <div class="card-grid">
-          <article class="card">
-            <h3>Analyzer</h3>
-            <p>Paste or point to a current card and a candidate factory site. Get two scores from 0 to 100, existing-card and new-line, plus a short plain-language readout.</p>
-          </article>
-          <article class="card">
-            <h3>Public index</h3>
-            <p>Read-only rankings of published cards in industrial, aerospace, medical, and electronics representation. Research snapshot, not an endorsement.</p>
-          </article>
-        </div>
-        <p class="consulting-note" style="margin-top:2rem">
-          This prototype is not a firm. There is no consulting practice and no representation book. Do not send line appointments or RFPs here.
-        </p>
+      <div class="container hero-inner">
+        <p class="eyebrow">North Bend, Washington</p>
+        <h1>Powerlynq LLC</h1>
+        <p class="lead">Technical sales and manufacturer representation.</p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p class="fine">PowerlynQ is a personal, non-commercial research prototype. It is not a consultancy, agency, or manufacturers’ representative. It is not affiliated with any employer. Scores are experimental and may be wrong. Do not rely on them to add or drop a line. No engagements accepted.</p>
-      <p class="fine" style="margin-top:1rem"><a href="index.html">Home</a> · <a href="/analyzer/">Analyzer</a> · <a href="line-card-index.html">Public index</a> · <a href="method.html">Method</a> · <a href="disclaimer.html">Disclaimer</a></p>
+      <p>© 2026 Powerlynq LLC · North Bend, WA · <a href="/atelier/">Other ventures</a></p>
     </div>
   </footer>
-  <script src="main.js"></script>
 </body>
 </html>
