@@ -4,7 +4,7 @@ Static website for **PowerlynQ LLC**, North Bend, Washington.
 
 ## Pages
 
-- **Home (`/`)** — minimal static homepage for PowerlynQ LLC: technical sales representation, strategic sourcing, and business services. The footer links to "Other ventures" (`/atelier/`).
+- **Home (`/`)** — minimal static homepage for PowerlynQ LLC: Technical Sales | Global Sourcing | Business Services. The footer links to "Other ventures" (`/atelier/`).
 - **Kalos Atelier (`/atelier/`)** — founding-stage page for Kalos Atelier, an art-materials venture working with makers in Eastern Europe and the Middle East. Manufacturer contact is by email only (`engage@powerlynq.com`).
 
 ## Hosting
